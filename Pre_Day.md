@@ -1,2 +1,2 @@
 2016-11-30
-The start of Analysis of Data from High-Throughput Molecular Biology Experiments HT16 Project. The objective is "Function of tumor suppressor ATRX/DAXX/H3.3 chromatin remodeling complex in preserving epigenomic and genomic stability". 
+The start of Analysis of Data from High-Throughput Molecular Biology Experiments HT16 Project. The objective is "Function of tumor suppressor ATRX/DAXX/H3.3 chromatin remodeling complex in preserving epigenomic and genomic stability".
