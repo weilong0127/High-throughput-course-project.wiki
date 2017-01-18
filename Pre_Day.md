@@ -1,2 +1,3 @@
 2016-11-30
 The start of Analysis of Data from High-Throughput Molecular Biology Experiments HT16 Project. The objective is "Function of tumor suppressor ATRX/DAXX/H3.3 chromatin remodeling complex in preserving epigenomic and genomic stability".
+* Background: G4Q are tertiary genome structures linked to double stranded DNA breaks. Histone variant H3.3 in complex with gene products DAXX and ATRX have been functionally linked to heterochromatic regions in the genome and is presumed to resolve G4Q complexes and reduce the incidence of double stranded breaks. This study aimed to investigate the role of this complex in promoting genome stability. 
